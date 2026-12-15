@@ -3,17 +3,27 @@ set -eu
 cd "${0:A:h}"
 source Scripts/config.zsh
 mode=${1:-stage}
-if (( $# > 1 )) || [[ "$mode" != stage && "$mode" != --local && "$mode" != --sign ]]; then
-    print -u2 'Usage: ./build [--local | --sign]'
+if (( $# > 1 )) || [[ "$mode" != stage && "$mode" != --local && "$mode" != --sign && "$mode" != --distribution ]]; then
+    print -u2 'Usage: ./build [--local | --sign | --distribution]'
     exit 1
 fi
 if [[ "$mode" == --local && ( -e 'Hi Skydive.app' || -L 'Hi Skydive.app' ) ]]; then
     print -u2 'Hi Skydive.app already exists. Move it aside or run ./build to stage a separate copy.'
     exit 1
 fi
-if [[ "$mode" == --sign ]]; then require_developer_id; fi
-/usr/bin/swift build -c release --product hi-skydive
-bin=$(/usr/bin/swift build -c release --show-bin-path)/hi-skydive
+swift_args=(-c release)
+if [[ "$mode" == --sign || "$mode" == --distribution ]]; then require_developer_id; fi
+if [[ "$mode" == --distribution ]]; then
+    if [[ -e "dist/Hi Skydive.app" ]]; then
+        print -u2 'Move the previous dist/Hi Skydive.app before building a release.'
+        exit 1
+    fi
+    # A public release always uses the identifier in the tracked manifest.
+    BUNDLE_ID=$(plutil -extract CFBundleIdentifier raw -o - Config/Info.plist)
+    swift_args+=(--arch arm64 --arch x86_64)
+fi
+/usr/bin/swift build "${swift_args[@]}" --product hi-skydive
+bin=$(/usr/bin/swift build "${swift_args[@]}" --show-bin-path)/hi-skydive
 ./Scripts/icon.zsh
 stage=$(mktemp -d .build/stage.XXXXXXXX)
 app="$stage/Hi Skydive.app"
@@ -23,7 +33,17 @@ install -m 644 Config/Info.plist "$app/Contents/Info.plist"
 plutil -replace CFBundleIdentifier -string "$BUNDLE_ID" "$app/Contents/Info.plist"
 install -m 644 .build/AppIcon.icns "$app/Contents/Resources/AppIcon.icns"
 plutil -lint "$app/Contents/Info.plist" Config/HiSkydive.entitlements
-if [[ "$mode" == --sign ]]; then
+if [[ "$mode" == --distribution ]]; then
+    executable="$app/Contents/MacOS/hi-skydive"
+    xcrun strip -S -x "$executable"
+    archs=$(lipo -archs "$executable")
+    [[ "$archs" == "x86_64 arm64" || "$archs" == "arm64 x86_64" ]] || { print -u2 "Unexpected architectures: $archs"; exit 1; }
+    if LC_ALL=C grep -aq '/Users/' "$executable"; then
+        print -u2 'Refusing to distribute a binary with local build paths.'
+        exit 1
+    fi
+fi
+if [[ "$mode" == --sign || "$mode" == --distribution ]]; then
     /usr/bin/codesign --force --options runtime --timestamp --sign "$SIGN_IDENTITY" \
         --entitlements Config/HiSkydive.entitlements "$app"
     verify_developer_id "$app"
@@ -31,6 +51,13 @@ else
     /usr/bin/codesign --force --timestamp=none --sign - \
         --entitlements Config/HiSkydive.entitlements "$app"
     /usr/bin/codesign --verify --strict "$app"
+fi
+if [[ "$mode" == --distribution ]]; then
+    mkdir -p dist
+    mv "$app" dist/
+    rmdir "$stage"
+    print "Built $PWD/dist/Hi Skydive.app"
+    exit 0
 fi
 if [[ "$mode" == stage ]]; then
     print "Staged $PWD/$app"

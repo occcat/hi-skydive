@@ -1,11 +1,12 @@
 # Sourced by the packaging scripts from the project root.
-# Only read three literal values. Never evaluate .env as shell code.
+# Only read the listed literal values. Never evaluate .env as shell code.
 if [[ -f .env ]]; then
     while IFS= read -r line || [[ -n $line ]]; do
         line=${line%$'\r'}
         case "$line" in
             BUNDLE_ID=*) : "${BUNDLE_ID:=${line#*=}}" ;;
             SIGN_IDENTITY=*) : "${SIGN_IDENTITY:=${line#*=}}" ;;
+            NOTARY_PROFILE=*) : "${NOTARY_PROFILE:=${line#*=}}" ;;
             TEAM_ID=*) : "${TEAM_ID:=${line#*=}}" ;;
         esac
     done < .env

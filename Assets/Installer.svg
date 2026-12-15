@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="920" viewBox="0 0 720 460">
+  <title>Hi Skydive installer background</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#b4e3ff"/><stop offset=".51" stop-color="#e0f6ff"/><stop offset="1" stop-color="#79c7fb"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".5" cy=".28" r=".63">
+      <stop stop-color="white" stop-opacity=".9"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cloud" x2="0" y2="1">
+      <stop stop-color="#ffffff"/><stop offset="1" stop-color="#d3ebff"/>
+    </linearGradient>
+    <linearGradient id="ink" x2="1" y2="0">
+      <stop stop-color="#3cb8f3"/><stop offset="1" stop-color="#2464d9"/>
+    </linearGradient>
+    <g id="voice" fill="none" stroke-linecap="round" stroke="#207ccf" stroke-width="3.6">
+      <path d="M0 0v1 M8 -4v8 M16 -9v18 M24 -17v34 M32 -6v12 M40 -10v20 M48 -3v6 M56 0v1"/>
+    </g>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#fff"/><stop offset=".71" stop-color="#fff" stop-opacity=".86"/>
+      <stop offset=".9" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <g id="halo">
+      <circle r="80" fill="url(#rim)" fill-opacity=".38" stroke="url(#rim)" stroke-opacity=".86" stroke-width="1.6"/>
+      <circle r="86" fill="none" stroke="url(#rim)" stroke-opacity=".6"/>
+    </g>
+    <path id="star" d="M0 -7 Q1 -1 6 0 Q1 1 0 7 Q-1 1 -6 0 Q-1 -1 0 -7Z" fill="#fff"/>
+  </defs>
+  <rect width="720" height="460" fill="url(#sky)"/>
+  <rect width="720" height="460" fill="url(#light)"/>
+  <g fill="white" opacity=".53">
+    <path d="M0 0H119Q107 18 82 17Q67 47 35 39Q20 62 0 58Z"/>
+    <path d="M720 0H630Q635 21 659 20Q681 42 701 33Q710 48 720 47Z"/>
+  </g>
+  <use xlink:href="#star" x="120" y="85"/>
+  <use xlink:href="#star" x="629" y="103"/>
+  <use xlink:href="#star" x="572" y="48"/>
+  <use xlink:href="#star" x="55" y="262"/>
+  <use xlink:href="#star" x="660" y="216"/>
+  <g font-family="Helvetica Neue,Helvetica,Arial,sans-serif" text-anchor="middle">
+    <text x="360" y="82" font-weight="700" font-size="39" letter-spacing="-1" fill="#102e62">Hi Skydive</text>
+    <text x="360" y="116" font-size="16" fill="#28547c">Drag Hi Skydive to Applications</text>
+  </g>
+  <g opacity=".65">
+    <use xlink:href="#voice" transform="translate(182 68)"/>
+    <use xlink:href="#voice" transform="translate(538 68) scale(-1 1)"/>
+  </g>
+  <use xlink:href="#halo" x="190" y="232"/>
+  <use xlink:href="#halo" x="530" y="232"/>
+  <path d="M309 232h.2 M320 228v8 M331 221v22 M342 226v12 M354 232h55 M393 217l16 15-16 15" fill="none" stroke="url(#ink)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path fill="#ecfaff" opacity=".6" d="M0 285Q54 274 78 339Q110 320 144 356Q187 340 211 382Q260 371 284 401Q307 385 338 396Q397 357 432 382Q466 342 522 362Q557 323 593 338Q607 305 639 311Q666 260 720 271V460H0Z"/>
+  <path fill="url(#cloud)" opacity=".85" d="M0 327C31 320 59 334 75 370C113 346 151 366 165 390C186 378 239 381 256 420Q302 395 333 431Q370 400 415 412Q452 372 508 395Q531 354 576 380Q602 332 639 350Q671 307 720 316V460H0Z"/>
+  <path fill="url(#cloud)" d="M0 400Q41 363 101 416Q159 387 182 439Q245 419 262 460H437Q460 415 498 441Q545 393 590 427Q626 379 665 404Q692 378 720 381V460H0Z"/>
+</svg>
