@@ -8,6 +8,7 @@ let package = Package(
     targets: [
         .target(name: "WakeCore"),
         .executableTarget(name: "HiSkydive", dependencies: ["WakeCore"]),
+        .testTarget(name: "HiSkydiveTests", dependencies: ["HiSkydive"]),
         .testTarget(name: "WakeCoreTests", dependencies: ["WakeCore"])
     ],
     swiftLanguageModes: [.v5]

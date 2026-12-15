@@ -6,6 +6,7 @@ import AVFoundation
 final class WakeController {
     enum Mode { case app, continuous, once, dryRun }
     let mode: Mode
+    var isSettingUp = false { didSet { previous = "" } }
     var paused = false { didSet { previous = "" } }
     var update: (String, Bool) -> Void = { message, _ in print(message) }
     private var previous = ""
@@ -18,6 +19,7 @@ final class WakeController {
     init(_ mode: Mode) { self.mode = mode }
 
     private func waitingFor() -> String? {
+        if isSettingUp { return "正在设置 Hi Skydive" }
         if paused { return "已暂停监听" }
         if !desktopIsActive() { return "等待桌面解锁" }
         if mode != .dryRun {

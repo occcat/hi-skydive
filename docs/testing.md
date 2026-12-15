@@ -6,7 +6,7 @@ Start with the lowest applicable tier. Budget for a cold SDK build separately fr
 
 | Tier | Run when | Cost and prerequisites | How to verify |
 | --- | --- | --- | --- |
-| 1 · Matching | Every code change | Seconds on a warm build. No microphone, speech model or Skydive session. | Run `swift test`. Check both accepted greetings and unrelated speech. |
+| 1 · Matching and setup | Every code change | Seconds on a warm build. No microphone, speech model or Skydive session. | Run `swift test`. Check greeting matches, permission order, launch behavior and cancellation with a simulated practice listener. |
 | 2 · Build | App, script, icon or configuration changes | A cold Swift build may take tens of seconds or longer. Local CPU and disk only. | Run `swift build -c release`, `./build` and the checks below. |
 | 3 · Synthetic speech | Recognition, buffering, matching or timing changes | Roughly a minute. Requires Samantha and a local en_US dictation model. | Run `./test`. Two positive and five negative cases must return the expected status codes. |
 | 4 · Live desktop | Before a user-facing release or after a handoff change | Several minutes with a person present. Requires a microphone, Accessibility and a working Skydive account. A real session may use network services. | Follow the manual checks below on an authorized Mac. |
@@ -21,6 +21,12 @@ swift build -c release
 ```
 
 For an installation check, use a clean checkout with no existing app, private signing settings or login job. Run `./build --local`, then `./Scripts/verify.zsh --app-only`. Inspect the output of `plutil -p "$(./Scripts/launch-agent.zsh)"`. Check the executable path, including spaces, and the single `--login` argument. Generating this file does not load it.
+
+## Guide and menu
+
+Use a separate staged app for a visual check. Confirm that manual launch opens one guide, **稍后设置** dismisses it and **使用引导…** opens it again. Verify the same permission order in both **权限设置** submenus. Launch the closed test app with `--login` to check that it stays quiet. Do not reset system permissions to simulate a fresh install.
+
+On an authorized Mac with no session in progress, pause the listener, open the guide, try **试试口令** and say the wake phrase. Only the guide should respond. Check stop, timeout, retry and closing while listening. After closing, the menu should still show **恢复监听**.
 
 ## Live desktop
 
