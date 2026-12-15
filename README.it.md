@@ -4,6 +4,10 @@
 
 **Di’ «Hi Skydive» per parlare con Skydive sul Mac senza usare Siri.**
 
+<p>
+  <a href="https://github.com/occcat/hi-skydive/releases/download/v1.0.0/Hi-Skydive-1.0.0-universal.dmg"><img src="https://img.shields.io/badge/Scarica%20per%20macOS-v1.0.0%20DMG-1266BC?style=for-the-badge&amp;logo=apple&amp;logoColor=white&amp;labelColor=101722" alt="Scarica per macOS · v1.0.0 DMG"></a>
+</p>
+
 <p><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <b>Italiano</b> · <a href="README.ru.md">Русский</a></p>
 
 <p><a href="#install">Installazione</a> · <a href="#first-use">Primi passi</a> · <a href="docs/setup.md">Risoluzione dei problemi</a> · <a href="docs/testing.md">Test</a></p>
@@ -23,7 +27,17 @@ Hi Skydive è un’app indipendente per la barra dei menu che funziona con [Skyd
 
 ## Installazione
 
-Occorrono macOS 26 o successivo, Swift 6.2 o successivo, l’SDK di macOS 26 o successivo e il modello di dettatura **en_US** installato. [Abilita Skydive](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac) e lascialo in esecuzione in background.
+**[Scarica il DMG](https://github.com/occcat/hi-skydive/releases/download/v1.0.0/Hi-Skydive-1.0.0-universal.dmg)** · [v1.0.0](https://github.com/occcat/hi-skydive/releases/tag/v1.0.0) · Apple Silicon + Intel
+
+Apri l’immagine disco, trascina **Hi Skydive** in **Applicazioni** e avvialo da lì. Il programma di installazione Universal 2 è firmato con Developer ID e autenticato da Apple. Non servono Xcode o un account sviluppatore.
+
+Occorrono macOS 26 o successivo, il modello di dettatura **en_US** installato e [Skydive in ChatGPT per Mac](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac). Apri Skydive una volta e lascialo in background.
+
+[Note di rilascio e checksum](https://github.com/occcat/hi-skydive/releases/tag/v1.0.0)
+
+### Compilare dai sorgenti
+
+Servono Swift 6.2 o successivo e l’SDK di macOS 26 o successivo.
 
 ```sh
 git clone https://github.com/occcat/hi-skydive.git

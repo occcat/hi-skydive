@@ -4,6 +4,10 @@
 
 **Mac で「Hi Skydive」と話しかけるだけで、Siri を使わずに Skydive の音声入力を開始。**
 
+<p>
+  <a href="https://github.com/occcat/hi-skydive/releases/download/v1.0.0/Hi-Skydive-1.0.0-universal.dmg"><img src="https://img.shields.io/badge/macOS%20%E7%89%88%E3%82%92%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v1.0.0%20DMG-1266BC?style=for-the-badge&amp;logo=apple&amp;logoColor=white&amp;labelColor=101722" alt="macOS 版をダウンロード · v1.0.0 DMG"></a>
+</p>
+
 <p><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.ru.md">Русский</a></p>
 
 <p><a href="#install">インストール</a> · <a href="#first-use">使い方</a> · <a href="docs/setup.md">トラブル対処</a> · <a href="docs/testing.md">テスト</a></p>
@@ -23,7 +27,17 @@ Hi Skydive は [Mac 版 ChatGPT の Skydive](https://openai.com/index/meet-skydi
 
 ## インストール
 
-macOS 26 以降、Swift 6.2 以降、macOS 26 以降の SDK、インストール済みの **en_US** 音声入力モデルが必要です。[Skydive を有効にし](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac)、バックグラウンドで起動しておきます。
+**[DMG をダウンロード](https://github.com/occcat/hi-skydive/releases/download/v1.0.0/Hi-Skydive-1.0.0-universal.dmg)** · [v1.0.0](https://github.com/occcat/hi-skydive/releases/tag/v1.0.0) · Apple Silicon + Intel
+
+ディスクイメージを開き、**Hi Skydive** を「アプリケーション」にドラッグして、そこから起動します。Universal 2 版は Developer ID で署名済みで、Apple の公証を受けています。Xcode や開発者アカウントは不要です。
+
+macOS 26 以降、インストール済みの **en_US** 音声入力モデル、[Mac 版 ChatGPT の Skydive](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac) が必要です。Skydive を一度開き、バックグラウンドで起動しておきます。
+
+[リリースノートとチェックサム](https://github.com/occcat/hi-skydive/releases/tag/v1.0.0)
+
+### ソースからビルド
+
+Swift 6.2 以降と macOS 26 以降の SDK が必要です。
 
 ```sh
 git clone https://github.com/occcat/hi-skydive.git

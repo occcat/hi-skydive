@@ -4,6 +4,10 @@
 
 **Say “Hi Skydive” to start a Skydive voice session on your Mac. No Siri required.**
 
+<p>
+  <a href="https://github.com/occcat/hi-skydive/releases/download/v1.0.0/Hi-Skydive-1.0.0-universal.dmg"><img src="https://img.shields.io/badge/Download%20for%20macOS-v1.0.0%20DMG-1266BC?style=for-the-badge&amp;logo=apple&amp;logoColor=white&amp;labelColor=101722" alt="Download for macOS · v1.0.0 DMG"></a>
+</p>
+
 <p><b>English</b> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.ru.md">Русский</a></p>
 
 <p><a href="#install">Install</a> · <a href="#first-use">Quick start</a> · <a href="docs/setup.md">Troubleshooting</a> · <a href="docs/testing.md">Testing</a></p>
@@ -28,7 +32,19 @@ Hi Skydive is a small, independent menu bar app for [Skydive in ChatGPT for Mac]
 
 ## Installation
 
-You need **macOS 26 or later**, a Swift 6.2+ toolchain with the macOS 26 SDK or newer, and [Skydive enabled in ChatGPT for Mac](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac). Open Skydive once and leave it running in the background. The listener requires an installed **en_US** dictation model. It will wait if the model is missing.
+**[Download the DMG](https://github.com/occcat/hi-skydive/releases/download/v1.0.0/Hi-Skydive-1.0.0-universal.dmg)** · [v1.0.0](https://github.com/occcat/hi-skydive/releases/tag/v1.0.0) · Apple Silicon + Intel
+
+Open the disk image, drag **Hi Skydive** to **Applications**, then launch it from Applications. The Universal 2 installer is signed with Developer ID and notarized by Apple. No Xcode or developer account is required.
+
+Requires macOS 26 or later, the installed **en_US** dictation model and [Skydive in ChatGPT for Mac](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac). Open Skydive once and keep it running in the background.
+
+[Release notes and checksum](https://github.com/occcat/hi-skydive/releases/tag/v1.0.0)
+
+<img src="docs/assets/installer.png" alt="Drag Hi Skydive to Applications in the disk image" width="540">
+
+### Build from source
+
+Source builds require Swift 6.2+ and the macOS 26 SDK or newer.
 
 ```sh
 git clone https://github.com/occcat/hi-skydive.git
@@ -52,7 +68,7 @@ A crossed-out microphone means the listener is waiting or paused. Check the menu
 
 ## Test one step at a time
 
-Pause the menu app before running a microphone test. Terminal may ask for its own permissions.
+Run these commands from a source checkout. Pause the menu app before running a microphone test. Terminal may ask for its own permissions.
 
 | Command | Effect |
 | --- | --- |
@@ -75,6 +91,7 @@ While listening, the helper processes microphone audio locally to find the greet
 ## Guides
 
 - [Local builds, optional Developer ID signing and login startup](docs/setup.md)
+- [Packaging and notarizing a release](docs/releasing.md)
 - [Source layout and microphone handoff](docs/development.md)
 - [Test tiers and manual verification](docs/testing.md)
 - [Contributor instructions](AGENTS.md) · [Report an issue](https://github.com/occcat/hi-skydive/issues)

@@ -4,6 +4,10 @@
 
 **说一句「Hi Skydive」，在 Mac 上开始 Skydive 语音交互，无需 Siri。**
 
+<p>
+  <a href="https://github.com/occcat/hi-skydive/releases/download/v1.0.0/Hi-Skydive-1.0.0-universal.dmg"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%20macOS%20%E7%89%88-v1.0.0%20DMG-1266BC?style=for-the-badge&amp;logo=apple&amp;logoColor=white&amp;labelColor=101722" alt="下载 macOS 版 · v1.0.0 DMG"></a>
+</p>
+
 <p><a href="README.md">English</a> · <b>简体中文</b> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.ru.md">Русский</a></p>
 
 <p><a href="#install">安装</a> · <a href="#first-use">快速上手</a> · <a href="docs/setup.md">常见问题</a> · <a href="docs/testing.md">测试</a></p>
@@ -28,7 +32,19 @@ Hi Skydive 是一款独立开发的 macOS 菜单栏小工具，配合 [ChatGPT �
 
 ## 安装
 
-需要 **macOS 26 或更高版本**、Swift 6.2 及以上的工具链、macOS 26 或更新的 SDK，以及已启用 [Skydive 的 Mac 版 ChatGPT](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac)。请先打开一次 Skydive，让它保持在后台。监听需要本机已有美式英语听写模型 **en_US**，程序不会自动下载。
+**[下载 DMG](https://github.com/occcat/hi-skydive/releases/download/v1.0.0/Hi-Skydive-1.0.0-universal.dmg)** · [v1.0.0](https://github.com/occcat/hi-skydive/releases/tag/v1.0.0) · Apple Silicon + Intel
+
+打开磁盘映像，将 **Hi Skydive** 拖到「应用程序」文件夹，再从那里启动。通用安装包已经过 Developer ID 签名和 Apple 公证，无需 Xcode 或开发者账号。
+
+需要 macOS 26 或更高版本、本机已安装的 **en_US** 听写模型和 [Mac 版 ChatGPT 中的 Skydive](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac)。请先打开一次 Skydive，让它保持在后台。
+
+[发行说明与校验值](https://github.com/occcat/hi-skydive/releases/tag/v1.0.0)
+
+<img src="docs/assets/installer.png" alt="将 Hi Skydive 拖入应用程序文件夹" width="540">
+
+### 从源码构建
+
+源码构建需要 Swift 6.2 及以上的工具链和 macOS 26 或更新的 SDK。
 
 ```sh
 git clone https://github.com/occcat/hi-skydive.git
@@ -52,7 +68,7 @@ open "Hi Skydive.app"
 
 ## 分步测试
 
-先在菜单栏暂停助手，再用终端测试麦克风。终端可能需要单独授权。
+以下命令在源码目录中执行。先在菜单栏暂停助手，再用终端测试麦克风。终端可能需要单独授权。
 
 | 命令 | 作用 |
 | --- | --- |
