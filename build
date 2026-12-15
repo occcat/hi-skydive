@@ -1,0 +1,46 @@
+#!/bin/zsh
+set -eu
+cd "${0:A:h}"
+source Scripts/config.zsh
+mode=${1:-stage}
+if (( $# > 1 )) || [[ "$mode" != stage && "$mode" != --local && "$mode" != --sign ]]; then
+    print -u2 'Usage: ./build [--local | --sign]'
+    exit 1
+fi
+if [[ "$mode" == --local && ( -e 'Hi Skydive.app' || -L 'Hi Skydive.app' ) ]]; then
+    print -u2 'Hi Skydive.app already exists. Move it aside or run ./build to stage a separate copy.'
+    exit 1
+fi
+if [[ "$mode" == --sign ]]; then require_developer_id; fi
+/usr/bin/swift build -c release --product hi-skydive
+bin=$(/usr/bin/swift build -c release --show-bin-path)/hi-skydive
+./Scripts/icon.zsh
+stage=$(mktemp -d .build/stage.XXXXXXXX)
+app="$stage/Hi Skydive.app"
+mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
+install -m 755 "$bin" "$app/Contents/MacOS/hi-skydive"
+install -m 644 Config/Info.plist "$app/Contents/Info.plist"
+plutil -replace CFBundleIdentifier -string "$BUNDLE_ID" "$app/Contents/Info.plist"
+install -m 644 .build/AppIcon.icns "$app/Contents/Resources/AppIcon.icns"
+plutil -lint "$app/Contents/Info.plist" Config/HiSkydive.entitlements
+if [[ "$mode" == --sign ]]; then
+    /usr/bin/codesign --force --options runtime --timestamp --sign "$SIGN_IDENTITY" \
+        --entitlements Config/HiSkydive.entitlements "$app"
+    verify_developer_id "$app"
+else
+    /usr/bin/codesign --force --timestamp=none --sign - \
+        --entitlements Config/HiSkydive.entitlements "$app"
+    /usr/bin/codesign --verify --strict "$app"
+fi
+if [[ "$mode" == stage ]]; then
+    print "Staged $PWD/$app"
+    exit 0
+fi
+if [[ -e 'Hi Skydive.app' ]]; then
+    old=$(mktemp -d .build/previous.XXXXXXXX)
+    mv 'Hi Skydive.app' "$old/"
+    print "Previous build moved to $old"
+fi
+mv "$app" ./
+rmdir "$stage"
+print "Built $PWD/Hi Skydive.app"

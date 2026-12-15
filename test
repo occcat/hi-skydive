@@ -1,0 +1,24 @@
+#!/bin/zsh
+# Local synthetic speech only. Never invoke the microphone or Skydive.
+set -eu
+cd "${0:A:h}"
+dir=$(mktemp -d "${TMPDIR:-/tmp}/hi-skydive.XXXXXXXX")
+trap 'rm -rf "$dir"' EXIT
+function check_speech {
+    local expected=$1 words=$2 voice=${3:-Samantha} code=0
+    print "[$voice] $words"
+    /usr/bin/say -v "$voice" -o "$dir/input.aiff" "[[slnc 500]] $words [[slnc 1600]]"
+    ./run --file "$dir/input.aiff" || code=$?
+    if [[ $code != $expected ]]; then
+        print -u2 "预期退出码 $expected，实际 $code"
+        exit 1
+    fi
+}
+check_speech 0 'Hi Skydive'
+check_speech 0 'Hi sky dive'
+check_speech 2 'Hi sky'
+check_speech 2 'Hi Skype'
+check_speech 2 'Can I skydive'
+check_speech 2 'Hi skydiver'
+check_speech 2 'Hey Skydive'
+print '7 个音频样例均符合预期。'

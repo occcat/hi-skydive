@@ -1,0 +1,10 @@
+#!/bin/zsh
+set -eu
+project=${0:A:h}
+bin="$project/Hi Skydive.app/Contents/MacOS/hi-skydive"
+if [[ ! -x "$bin" ]]; then
+    /usr/bin/swift build --package-path "$project" --product hi-skydive -c release
+    bin=$(/usr/bin/swift build --package-path "$project" -c release --show-bin-path)/hi-skydive
+fi
+if (( $# == 0 )); then set -- --listen; fi
+exec "$bin" "$@"
