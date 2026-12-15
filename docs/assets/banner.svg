@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 256" width="1200" height="256" role="img" aria-labelledby="title">
+  <title id="title">Hi Skydive</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#cee7ff"/><stop offset=".5" stop-color="#effaff"/><stop offset="1" stop-color="#b7e7ff"/>
+    </linearGradient>
+    <radialGradient id="cloud" cx=".45" cy=".22" r=".84">
+      <stop stop-color="#a9feff"/><stop offset=".42" stop-color="#61d6ff"/><stop offset="1" stop-color="#3686fa"/>
+    </radialGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#4a83e8" stop-opacity=".12"/><stop offset=".4" stop-color="#268bff" stop-opacity=".6"/>
+      <stop offset=".69" stop-color="#55cafe" stop-opacity=".7"/><stop offset="1" stop-color="#5cbafe" stop-opacity=".15"/>
+    </linearGradient>
+    <path id="sound" fill="none" stroke="url(#wave)" stroke-linecap="round" stroke-width="7" d="M8 126v4 M22 119v18 M36 111v34 M50 123v10 M64 106v44 M78 91v74 M92 103v50 M106 74v108 M120 46v164 M134 70v116 M148 96v64 M162 114v28 M176 81v94 M190 96v64 M204 82v92 M218 110v36 M232 115v26 M246 119v18 M260 110v36 M274 121v14 M288 125v6 M302 126v4"/>
+  </defs>
+  <rect width="1200" height="256" rx="26" fill="url(#sky)"/>
+  <use xlink:href="#sound"/>
+  <use xlink:href="#sound" transform="translate(1200 0) scale(-1 1)"/>
+  <g transform="translate(342 58)">
+    <path d="M36 37C43 8 76 2 96 23C120 18 141 43 131 67C151 88 137 116 112 119C101 140 74 143 58 128C34 138 7 119 13 94C-7 72 7 42 36 37Z" fill="url(#cloud)" stroke="#fff" stroke-opacity=".85" stroke-width="4"/>
+    <g fill="#09275d">
+      <rect x="60" y="37" width="24" height="46" rx="12"/>
+      <path d="M48 65v6a24 24 0 0 0 48 0v-6M72 95v13m-12 0h24" fill="none" stroke="#09275d" stroke-width="7" stroke-linecap="round"/>
+    </g>
+  </g>
+  <text x="511" y="154" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="78" font-weight="700" letter-spacing="-1" fill="#0a2353">Hi Skydive</text>
+</svg>

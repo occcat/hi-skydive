@@ -1,0 +1,61 @@
+<div align="center">
+
+<img src="docs/assets/banner.svg" alt="Hi Skydive" width="100%">
+
+**Mac で「Hi Skydive」と話しかけるだけで、Siri を使わずに Skydive の音声入力を開始。**
+
+<p><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.ru.md">Русский</a></p>
+
+<p><a href="#install">インストール</a> · <a href="#first-use">使い方</a> · <a href="docs/setup.md">トラブル対処</a> · <a href="docs/testing.md">テスト</a></p>
+
+</div>
+
+Hi Skydive は [Mac 版 ChatGPT の Skydive](https://openai.com/index/meet-skydive/) と連携する、独立開発のメニューバーアプリです。Mac 上で合言葉を認識すると、マイクを解放してから Skydive の音声入力を開始します。
+
+## 主な機能
+
+- **ローカル認識**　macOS の米国英語の音声入力モデルを使い、録音や文字起こしを保存しません。
+- **音声モードを直接起動**　前回の入力方法に左右されるショートカットよりも **Session → Start Voice** を優先します。
+- **会話を維持**　既存の音声セッションが終了するまで待ち、ミュートを勝手に解除しません。
+- **メニューバーと Dock**　状態の確認、一時停止、再開、終了ができます。ログイン時の起動は任意です。
+
+<a id="install"></a>
+
+## インストール
+
+macOS 26 以降、Swift 6.2 以降、macOS 26 以降の SDK、インストール済みの **en_US** 音声入力モデルが必要です。[Skydive を有効にし](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac)、バックグラウンドで起動しておきます。
+
+```sh
+git clone https://github.com/occcat/hi-skydive.git
+cd hi-skydive
+./build --local
+open "Hi Skydive.app"
+```
+
+プロジェクト内にローカル署名済みアプリが作成されます。開発者アカウント、API キー、`.env` は不要です。
+
+<a id="first-use"></a>
+
+## 最初の使い方
+
+1. メニューバーのマイクをクリックします。画面表示は簡体字中国語です。**允许辅助功能…** を選び、システム設定の「プライバシーとセキュリティ」で Hi Skydive にアクセシビリティを許可します。
+2. 同じメニューから **允许麦克风…** を選んでマイクを許可します。
+3. マイクが塗りつぶされたら **Hi Skydive** とだけ言い、**Talk or type** が表示されてから用件を話します。切り替え中の音声は転送されません。
+4. **暂停监听** で一時停止、**恢复监听** で再開します。**退出 Hi Skydive** でアプリを終了しても、Skydive の会話は続きます。
+
+## 動作確認
+
+アプリを一時停止してからターミナルで実行します。ターミナルにも別途権限が必要な場合があります。
+
+```sh
+./run --check
+./run --dry-run
+```
+
+最初のコマンドは権限、モデル、アプリの状態を確認します。次のコマンドは合言葉を認識すると終了します。`./run --wake` は実際の音声セッションを開始します。`swift test` と `./test` で単体テストと合成音声テストを実行できます。
+
+## プライバシーと制限
+
+待機中は端末上で音声を解析します。周囲の音声でも起動する場合があります。話者認証は行いません。後続の会話には Skydive の権限と利用条件が適用されます。英語の操作ラベルが変わると自動操作に影響します。約 10 秒経っても開始しないときは **Speak to Skydive** を確認してください。
+
+[設定とログイン時の起動](docs/setup.md) · [開発ガイド](docs/development.md) · [テスト](docs/testing.md)

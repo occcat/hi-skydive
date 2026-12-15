@@ -1,0 +1,61 @@
+<div align="center">
+
+<img src="docs/assets/banner.svg" alt="Hi Skydive" width="100%">
+
+**Di’ «Hi Skydive» per parlare con Skydive sul Mac senza usare Siri.**
+
+<p><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <b>Italiano</b> · <a href="README.ru.md">Русский</a></p>
+
+<p><a href="#install">Installazione</a> · <a href="#first-use">Primi passi</a> · <a href="docs/setup.md">Risoluzione dei problemi</a> · <a href="docs/testing.md">Test</a></p>
+
+</div>
+
+Hi Skydive è un’app indipendente per la barra dei menu che funziona con [Skydive in ChatGPT per Mac](https://openai.com/index/meet-skydive/). Riconosce la frase sul Mac, libera il microfono e chiede a Skydive di avviare l’input vocale.
+
+## Funzioni
+
+- **Riconoscimento locale.** Usa il modello di dettatura in inglese americano di macOS. Non salva registrazioni né trascrizioni.
+- **Accesso diretto alla voce.** Preferisce **Session → Start Voice** perché la scorciatoia abituale può riaprire un campo di testo.
+- **Rispetto della sessione.** Attende che la conversazione finisca e non riattiva un microfono disattivato.
+- **Barra dei menu e Dock.** Controlla lo stato, sospendi o riprendi l’ascolto oppure esci dall’app. L’avvio al login è facoltativo.
+
+<a id="install"></a>
+
+## Installazione
+
+Occorrono macOS 26 o successivo, Swift 6.2 o successivo, l’SDK di macOS 26 o successivo e il modello di dettatura **en_US** installato. [Abilita Skydive](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac) e lascialo in esecuzione in background.
+
+```sh
+git clone https://github.com/occcat/hi-skydive.git
+cd hi-skydive
+./build --local
+open "Hi Skydive.app"
+```
+
+I comandi creano un’app firmata localmente nella cartella del progetto. Non servono un account sviluppatore, una chiave API o un file `.env`.
+
+<a id="first-use"></a>
+
+## Primi passi
+
+1. Fai clic sul microfono nella barra dei menu. L’interfaccia è in cinese semplificato. Seleziona **允许辅助功能…** e autorizza Hi Skydive in Impostazioni di Sistema → Privacy e sicurezza → Accessibilità.
+2. Nello stesso menu scegli **允许麦克风…** e autorizza il microfono.
+3. Quando l’icona del microfono diventa piena, pronuncia solo **Hi Skydive**. Attendi **Talk or type** prima di fare la richiesta. L’audio durante il passaggio non viene inoltrato.
+4. Usa **暂停监听** per sospendere l’ascolto e **恢复监听** per riprenderlo. **退出 Hi Skydive** chiude l’assistente senza interrompere la conversazione in Skydive.
+
+## Verifica
+
+Sospendi l’app prima delle prove in Terminale. Terminale potrebbe richiedere autorizzazioni separate.
+
+```sh
+./run --check
+./run --dry-run
+```
+
+Il primo comando controlla autorizzazioni, modello e stato. Il secondo si chiude dopo aver riconosciuto la frase. `./run --wake` avvia una vera sessione vocale. Usa `swift test` e `./test` per i test unitari e le prove con voce sintetica.
+
+## Privacy e limiti
+
+Durante l’ascolto il Mac elabora l’audio in locale. Altre voci e registrazioni possono attivare l’app, che non verifica l’identità di chi parla. La conversazione successiva dipende dai servizi e dalle autorizzazioni di Skydive. L’integrazione usa i controlli in inglese. Se la voce non si attiva entro circa dieci secondi, cerca **Speak to Skydive**.
+
+[Configurazione e avvio automatico](docs/setup.md) · [Sviluppo](docs/development.md) · [Test](docs/testing.md)
