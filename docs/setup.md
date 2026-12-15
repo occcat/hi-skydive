@@ -27,6 +27,14 @@ Use `security find-identity -v -p codesigning` locally to identify your certific
 ./Scripts/verify.zsh --app-only
 ```
 
+## First launch from source
+
+The first manual launch opens **使用引导…**. The guide highlights the next missing permission, starting with Microphone and then Accessibility. Open **权限设置** in the menu bar to revisit either setting. If the US English model is missing, the guide links to Keyboard settings. All grants require your input.
+
+Choose **试试口令** for an optional 12-second local practice session. It shares the listener lock, leaves active Skydive sessions alone and stops at recognition. Closing the window ends practice and restores the previous listening or paused state. **稍后设置** lets you leave before granting access. The helper waits until all required permissions are available.
+
+LaunchAgent startup with `--login` keeps the window hidden. Use **使用引导…** or ⌘, while Hi Skydive is active to reopen it.
+
 ## Optional login startup
 
 The build leaves login startup off. You can add the app through **System Settings → General → Login Items & Extensions**. If you prefer a LaunchAgent, use the procedure below and avoid enabling both methods.
@@ -67,7 +75,7 @@ cmp "$job" "$target" &&
 | Symptom | What to check |
 | --- | --- |
 | The menu shows a crossed-out microphone | Open it to see the current state. **恢复监听** resumes a paused listener. A muted Skydive voice session keeps the helper waiting. |
-| The terminal works but the app waits | The terminal and app have separate grants. Click **允许辅助功能…** for Accessibility, then **允许麦克风…** for Microphone. Check **Privacy & Security** in System Settings. |
+| The terminal works but the app waits | The terminal and app have separate grants. Choose **权限设置 → 麦克风…** for Microphone and **权限设置 → 辅助功能…** for Accessibility. Check **Privacy & Security** in System Settings. |
 | The English model is missing | Check `./run --check`. The listener needs the US English dictation model installed on this Mac. It will not fetch a model or fall back to remote recognition. |
 | Only a text field opens | Use **Speak to Skydive** manually. Check the Skydive version, English control labels and connection. Control+Space can also be assigned to input switching. |
 | The audio device changed | Resume or reopen the helper. Test the microphone independently with `./run --dry-run`. |

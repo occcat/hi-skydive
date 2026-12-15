@@ -41,6 +41,19 @@ func recognize(file url: URL?, pause: @escaping @MainActor () throws -> Bool = {
     try await analyzer.setContext(context)
     try await analyzer.prepareToAnalyze(in: format)
 
+    if url == nil {
+        do {
+            try Task.checkCancellation()
+            if try await pause() {
+                await analyzer.cancelAndFinishNow()
+                return .paused
+            }
+        } catch {
+            await analyzer.cancelAndFinishNow()
+            throw error
+        }
+    }
+
     let (audio, input) = Inputs.makeStream(bufferingPolicy: .bufferingNewest(32))
     let (events, done) = AsyncThrowingStream<Detection, Error>.makeStream()
     let engine = AVAudioEngine()

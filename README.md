@@ -59,6 +59,8 @@ This creates a locally signed app in your checkout. The build uses Swift Package
 
 ## Quick start
 
+If you built from source, open **使用引导…** from the menu bar. Allow **麦克风** (Microphone) and **辅助功能** (Accessibility), then choose **试试口令** to practice locally or **开始使用** to finish. **权限设置** reopens each permission. For the v1.0.0 download, follow steps 1 and 2 below.
+
 1. Click the microphone in the menu bar. The helper currently uses Simplified Chinese labels. Choose **允许辅助功能…** and enable **Hi Skydive** in **System Settings → Privacy & Security → Accessibility**.
 2. Open the same menu, choose **允许麦克风…** and grant microphone access. These permissions are separate from Skydive's own permissions.
 3. A filled microphone means the helper is listening. Say **Hi Skydive**, pause and wait for **Talk or type**. Now speak your request.

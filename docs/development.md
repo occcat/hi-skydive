@@ -11,6 +11,7 @@
 | State | [WakeController](../Sources/HiSkydive/App/WakeController.swift) | Pause, share the listener lock, release the microphone and wait before listening again. |
 | Interaction | [Skydive](../Sources/HiSkydive/Skydive/Skydive.swift) and [Accessibility](../Sources/HiSkydive/Skydive/Accessibility.swift) | Read voice controls and open a new session only when appropriate. |
 | Interface | [App](../Sources/HiSkydive/App) | Start the menu bar and Dock app, or handle command-line options. |
+| First launch | [Onboarding](../Sources/HiSkydive/Onboarding) | Present the guide, share permission actions with the menu and isolate optional practice from wake actions. |
 | Packaging | [Config](../Config) and [Scripts](../Scripts) | Supply the bundle manifest, entitlements, icon generation and login template. |
 
 ## From speech to a session

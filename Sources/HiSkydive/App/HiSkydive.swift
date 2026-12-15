@@ -6,9 +6,9 @@ enum HiSkydive {
     static func main() {
         setbuf(stdout, nil)
         let args = Array(CommandLine.arguments.dropFirst())
-        if args == ["--login"] || (args.isEmpty && Bundle.main.bundleURL.pathExtension == "app") {
+        if let launch = SetupLaunch(arguments: args, inBundle: Bundle.main.bundleURL.pathExtension == "app") {
             let app = NSApplication.shared
-            let delegate = MenuBar()
+            let delegate = MenuBar(launch: launch)
             app.delegate = delegate
             app.setActivationPolicy(.regular)
             withExtendedLifetime(delegate) { app.run() }

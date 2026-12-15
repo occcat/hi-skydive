@@ -71,3 +71,6 @@ secrets.*
 *.bak
 *.swp
 *~
+
+# Local feature worktrees
+/.worktree/

@@ -1,22 +1,18 @@
 # Working on Hi Skydive
 
-- The default branch is `main`. Start from the latest `origin/main` and target pull requests at `main`.
-- Run SwiftPM and shell commands from the repository root. Read [the project guide](docs/development.md) before changing the app, packaging or login behavior.
-- Use `ego-browser` whenever browser control is required.
+## Delivery
 
-## Branches and commits
+- Follow the [delivery workflow](docs/workflow.md) in each affected repository. Keep the primary checkout on the latest `main`. Check local and remote names before creating a unique English `$USER/<feature-slug>` branch from `origin/main` in an ignored `.worktree/` checkout.
+- Commit each small milestone separately on that branch. Use English [Conventional Commits](https://www.conventionalcommits.org/) with a subject, blank line and detailed body covering only what changed and why.
+- After testing, push the branch and open a PR or MR against `main` in English. Include the implementation, test plan, procedure, results, conclusions and remaining gaps.
+- Merge directly once required checks pass. Verify that the branch tip is an ancestor of remote `main`, sync local `main` and remove only the merged branches and worktrees for this task.
 
-- Create a separate, short, hyphenated branch for every small milestone. Commit each milestone on its own branch.
-- Write every commit message in English and follow [Conventional Commits](https://www.conventionalcommits.org/). A multiline message is mandatory. Use a `type(scope): summary` subject, a blank line and a detailed body.
-- Describe only what changed and why. Include enough detail to explain the behavior and the reason for the change. Keep test output, task status and unrelated commentary out of the message.
-- Keep pull requests focused. Include verification results and any untested behavior in the pull request.
+## Development
 
-## Implementation and testing
-
-- Keep `WakeCore` independent of AppKit, Speech and microphone permissions. Put macOS integration in `HiSkydive`.
-- Preserve local recognition, microphone handoff and existing voice sessions. Never log speech or bundle private configuration.
-- When designing the test architecture, account for execution time, resource use and operational cost. Define a tiered test plan with clear triggers and use the cheapest tier that exercises the change. See [testing](docs/testing.md).
+- Read the [project guide](docs/development.md) before changing the app, packaging or login behavior. Run commands from the checkout root. Use `ego-browser` for browser control.
+- Keep macOS integration in `HiSkydive` and `WakeCore` independent of AppKit, Speech and microphone permissions. Preserve local recognition, microphone handoff and active voice sessions. Never log speech or commit private configuration.
+- Plan [tiered tests](docs/testing.md) around execution time, resource costs and risk. Start with the cheapest tier that exercises the change.
 
 ## Maintaining these instructions
 
-Keep `AGENTS.md` concise and clearly sectioned. Consistently apply progressive disclosure. Maintain implementation details, examples and procedures in Markdown files under `./docs` and link to them here.
+Keep this file concise and clearly sectioned. Use progressive disclosure. Link to Markdown files in [docs](docs/) for procedures, examples and checklists.

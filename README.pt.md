@@ -52,6 +52,8 @@ Os comandos criam um app assinado localmente na pasta do projeto. Você não pre
 
 ## Primeiros passos
 
+Se você compilou o app, abra **使用引导…** na barra de menus. Autorize **麦克风** (microfone) e **辅助功能** (acessibilidade). Escolha **试试口令** para praticar no Mac ou **开始使用** para concluir. Confira as permissões em **权限设置**. Se baixou a versão 1.0.0, siga as etapas 1 e 2.
+
 1. Clique no microfone da barra de menus. A interface está em chinês simplificado. Escolha **允许辅助功能…** e permita o acesso do Hi Skydive em Ajustes do Sistema → Privacidade e Segurança → Acessibilidade.
 2. No mesmo menu, escolha **允许麦克风…** e autorize o microfone.
 3. Quando o ícone estiver preenchido, diga apenas **Hi Skydive**. Aguarde **Talk or type** antes de fazer o pedido. O áudio da transição não é encaminhado.
