@@ -10,7 +10,7 @@
 
 <p><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <b>Português</b> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.ru.md">Русский</a></p>
 
-<p><a href="#install">Instalação</a> · <a href="#first-use">Primeiros passos</a> · <a href="docs/setup.md">Solução de problemas</a> · <a href="docs/testing.md">Testes</a></p>
+<p><a href="#install">Instalação</a> · <a href="#first-use">Primeiros passos</a> · <a href="docs/setup.md">Solução de problemas</a> · <a href="docs/testing.md">Testes</a> · <a href="LICENSE">Licença MIT</a></p>
 
 </div>
 
