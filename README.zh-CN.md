@@ -95,4 +95,8 @@ open "Hi Skydive.app"
 - [本地构建、开发者签名与可选的登录自启](docs/setup.md)
 - [项目结构与麦克风交接](docs/development.md)
 - [分级测试与手动验证](docs/testing.md)
-- [贡献说明](AGENTS.md) · [反馈问题](https://github.com/occcat/hi-skydive/issues)
+- [维护者指南](AGENTS.md) · [反馈问题](https://github.com/occcat/hi-skydive/issues)
+
+## 贡献说明
+
+我们不接受外部 PR。如果你有自己的想法，欢迎 [Fork 本仓库](https://github.com/occcat/hi-skydive/fork)，在自己的版本中实现。

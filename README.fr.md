@@ -75,3 +75,7 @@ La première commande vérifie les autorisations, le modèle et l’état de Sky
 Pendant l’écoute, le Mac traite le son localement. La voix d’un tiers ou un enregistrement peut déclencher l’application. Elle ne vérifie pas l’identité de la personne qui parle. La suite de la conversation relève des autorisations et services de Skydive. L’intégration dépend des libellés anglais. Après dix secondes sans réponse, vérifiez le bouton **Speak to Skydive**.
 
 [Configuration et lancement automatique](docs/setup.md) · [Développement](docs/development.md) · [Tests](docs/testing.md)
+
+## Contributions
+
+Nous n’acceptons pas les pull requests externes. Si vous avez une idée, vous pouvez [créer un fork de ce dépôt](https://github.com/occcat/hi-skydive/fork) et la développer dans votre propre version.
