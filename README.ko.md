@@ -27,6 +27,8 @@ Hi Skydive는 [Mac용 ChatGPT의 Skydive](https://openai.com/index/meet-skydive/
 
 ## 설치
 
+**Hi Skydive는 macOS만 지원합니다. Windows는 지원하지 않습니다.**
+
 **[DMG 다운로드](https://github.com/occcat/hi-skydive/releases/download/v1.0.0/Hi-Skydive-1.0.0-universal.dmg)** · [v1.0.0](https://github.com/occcat/hi-skydive/releases/tag/v1.0.0) · Apple Silicon + Intel
 
 디스크 이미지를 열고 **Hi Skydive** 를 응용 프로그램 폴더로 드래그한 다음 그곳에서 실행하세요. Universal 2 설치 파일은 Developer ID로 서명되었으며 Apple 공증을 받았습니다. Xcode나 개발자 계정은 필요하지 않습니다.

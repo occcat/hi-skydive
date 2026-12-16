@@ -32,6 +32,8 @@ Hi Skydive is a small, independent menu bar app for [Skydive in ChatGPT for Mac]
 
 ## Installation
 
+**Hi Skydive supports macOS only. Windows is unsupported.**
+
 **[Download the DMG](https://github.com/occcat/hi-skydive/releases/download/v1.0.0/Hi-Skydive-1.0.0-universal.dmg)** · [v1.0.0](https://github.com/occcat/hi-skydive/releases/tag/v1.0.0) · Apple Silicon + Intel
 
 Open the disk image, drag **Hi Skydive** to **Applications**, then launch it from Applications. The Universal 2 installer is signed with Developer ID and notarized by Apple. No Xcode or developer account is required.

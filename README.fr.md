@@ -27,6 +27,8 @@ Hi Skydive est une application indépendante qui se loge dans la barre des menus
 
 ## Installation
 
+**Hi Skydive fonctionne uniquement sous macOS. Windows n’est pas pris en charge.**
+
 **[Télécharger le DMG](https://github.com/occcat/hi-skydive/releases/download/v1.0.0/Hi-Skydive-1.0.0-universal.dmg)** · [v1.0.0](https://github.com/occcat/hi-skydive/releases/tag/v1.0.0) · Apple Silicon + Intel
 
 Ouvrez l’image disque, faites glisser **Hi Skydive** vers **Applications**, puis lancez l’app depuis ce dossier. Le programme d’installation Universal 2 est signé avec Developer ID et validé par le service de notarisation d’Apple. Vous pouvez l’utiliser sans Xcode ni compte développeur.

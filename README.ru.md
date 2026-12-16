@@ -27,6 +27,8 @@ Hi Skydive — независимое приложение для строки �
 
 ## Установка
 
+**Hi Skydive поддерживает только macOS. Windows не поддерживается.**
+
 **[Скачать DMG](https://github.com/occcat/hi-skydive/releases/download/v1.0.0/Hi-Skydive-1.0.0-universal.dmg)** · [v1.0.0](https://github.com/occcat/hi-skydive/releases/tag/v1.0.0) · Apple Silicon + Intel
 
 Откройте образ диска, перетащите **Hi Skydive** в папку «Программы» и запустите приложение из этой папки. Установщик Universal 2 подписан сертификатом Developer ID и прошёл нотариальную проверку Apple. Xcode и учётная запись разработчика не нужны.

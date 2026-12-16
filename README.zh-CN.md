@@ -32,6 +32,8 @@ Hi Skydive 是一款独立开发的 macOS 菜单栏小工具，配合 [ChatGPT �
 
 ## 安装
 
+**Hi Skydive 仅支持 macOS，不支持 Windows。**
+
 **[下载 DMG](https://github.com/occcat/hi-skydive/releases/download/v1.0.0/Hi-Skydive-1.0.0-universal.dmg)** · [v1.0.0](https://github.com/occcat/hi-skydive/releases/tag/v1.0.0) · Apple Silicon + Intel
 
 打开磁盘映像，将 **Hi Skydive** 拖到「应用程序」文件夹，再从那里启动。通用安装包已经过 Developer ID 签名和 Apple 公证，无需 Xcode 或开发者账号。

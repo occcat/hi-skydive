@@ -1,5 +1,7 @@
 # Working on Hi Skydive
 
+Hi Skydive supports macOS only. The delivery workflow is for repository collaborators. External pull requests are closed.
+
 ## Delivery
 
 - Follow the [delivery workflow](docs/workflow.md) in each affected repository. Keep the primary checkout on the latest `main`. Check local and remote names before creating a unique English `$USER/<feature-slug>` branch from `origin/main` in an ignored `.worktree/` checkout.
