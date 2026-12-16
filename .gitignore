@@ -74,7 +74,3 @@ secrets.*
 
 # Local feature worktrees
 /.worktree/
-
-# .NET build outputs
-**/bin/
-**/obj/
