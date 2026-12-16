@@ -5,7 +5,7 @@
 **说一句「Hi Skydive」，在 Mac 上开始 Skydive 语音交互，无需 Siri。**
 
 <p>
-  <a href="https://github.com/occcat/hi-skydive/releases/download/v1.0.0/Hi-Skydive-1.0.0-universal.dmg"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%20macOS%20%E7%89%88-v1.0.0%20DMG-1266BC?style=for-the-badge&amp;logo=apple&amp;logoColor=white&amp;labelColor=101722" alt="下载 macOS 版 · v1.0.0 DMG"></a>
+  <a href="https://github.com/occcat/hi-skydive/releases/download/v1.1.0/Hi-Skydive-1.1.0-universal.dmg"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%20macOS%20%E7%89%88-v1.1.0%20DMG-1266BC?style=for-the-badge&amp;logo=apple&amp;logoColor=white&amp;labelColor=101722" alt="下载 macOS 版 · v1.1.0 DMG"></a>
 </p>
 
 <p><a href="README.md">English</a> · <b>简体中文</b> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.ru.md">Русский</a></p>
@@ -34,13 +34,13 @@ Hi Skydive 是一款独立开发的 macOS 菜单栏小工具，配合 [ChatGPT �
 
 **Hi Skydive 仅支持 macOS，不支持 Windows。**
 
-**[下载 DMG](https://github.com/occcat/hi-skydive/releases/download/v1.0.0/Hi-Skydive-1.0.0-universal.dmg)** · [v1.0.0](https://github.com/occcat/hi-skydive/releases/tag/v1.0.0) · Apple Silicon + Intel
+**[下载 DMG](https://github.com/occcat/hi-skydive/releases/download/v1.1.0/Hi-Skydive-1.1.0-universal.dmg)** · [v1.1.0](https://github.com/occcat/hi-skydive/releases/tag/v1.1.0) · Apple Silicon + Intel
 
 打开磁盘映像，将 **Hi Skydive** 拖到「应用程序」文件夹，再从那里启动。通用安装包已经过 Developer ID 签名和 Apple 公证，无需 Xcode 或开发者账号。
 
 需要 macOS 26 或更高版本、本机已安装的 **en_US** 听写模型和 [Mac 版 ChatGPT 中的 Skydive](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac)。请先打开一次 Skydive，让它保持在后台。
 
-[发行说明与校验值](https://github.com/occcat/hi-skydive/releases/tag/v1.0.0)
+[发行说明与校验值](https://github.com/occcat/hi-skydive/releases/tag/v1.1.0)
 
 <img src="docs/assets/installer.png" alt="将 Hi Skydive 拖入应用程序文件夹" width="540">
 
@@ -61,10 +61,10 @@ open "Hi Skydive.app"
 
 ## 快速上手
 
-源码构建版可以从菜单栏打开 **使用引导…**，依次允许 **麦克风** 和 **辅助功能**。选 **试试口令** 可在本机练习，也可以直接选 **开始使用**。以后可从 **权限设置** 查看或更改授权。下载的 v1.0.0 请按下方第 1、2 步授权。
+首次打开 Hi Skydive 时会显示使用引导。之后可点击菜单栏的麦克风，选择 **使用引导…** 重新打开。
 
-1. 点击顶部麦克风，选择 **允许辅助功能…**。在「系统设置 → 隐私与安全性 → 辅助功能」中为 **Hi Skydive** 打开权限。
-2. 再次点击麦克风，选择 **允许麦克风…** 并同意。Hi Skydive 和 Skydive 各自需要授权。
+1. 依次为 Hi Skydive 允许 **麦克风** 和 **辅助功能**。之后可在 **权限设置** 中查看或更改授权。
+2. 点击 **试试口令** 可以在本机练习，不会开启语音会话。也可以跳过练习，直接点击 **开始使用**。
 3. 实心麦克风表示正在监听。单独说 **Hi Skydive**，等看到 **Talk or type** 后再说需求。
 4. 点击 **暂停监听** 或 **恢复监听** 控制口令识别。选择 **退出 Hi Skydive** 只会退出助手。已开启的语音会话需要在 Skydive 中结束。
 
