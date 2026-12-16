@@ -10,7 +10,7 @@
 
 <p><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.ru.md">Русский</a></p>
 
-<p><a href="#install">설치</a> · <a href="#first-use">빠른 시작</a> · <a href="docs/setup.md">문제 해결</a> · <a href="docs/testing.md">테스트</a></p>
+<p><a href="#install">설치</a> · <a href="#first-use">빠른 시작</a> · <a href="docs/setup.md">문제 해결</a> · <a href="docs/testing.md">테스트</a> · <a href="LICENSE">MIT 라이선스</a></p>
 
 </div>
 

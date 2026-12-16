@@ -12,3 +12,7 @@ This directory contains the first platform-independent foundation for a Windows 
 ## Status
 
 This foundation can be compiled and tested on Linux. A real Windows voice handoff cannot be completed until a Windows Skydive or ChatGPT target is identified and its UI automation contract is available.
+
+## License
+
+The Windows foundation uses the same [MIT License](../LICENSE) as Hi Skydive.
