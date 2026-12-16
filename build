@@ -32,6 +32,7 @@ install -m 755 "$bin" "$app/Contents/MacOS/hi-skydive"
 install -m 644 Config/Info.plist "$app/Contents/Info.plist"
 plutil -replace CFBundleIdentifier -string "$BUNDLE_ID" "$app/Contents/Info.plist"
 install -m 644 .build/AppIcon.icns "$app/Contents/Resources/AppIcon.icns"
+install -m 644 LICENSE "$app/Contents/Resources/LICENSE"
 plutil -lint "$app/Contents/Info.plist" Config/HiSkydive.entitlements
 if [[ "$mode" == --distribution ]]; then
     executable="$app/Contents/MacOS/hi-skydive"
