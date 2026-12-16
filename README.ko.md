@@ -5,7 +5,7 @@
 **Mac에서 “Hi Skydive”라고 말하면 Siri 없이 Skydive 음성 입력을 시작합니다.**
 
 <p>
-  <a href="https://github.com/occcat/hi-skydive/releases/download/v1.0.0/Hi-Skydive-1.0.0-universal.dmg"><img src="https://img.shields.io/badge/macOS%EC%9A%A9%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-v1.0.0%20DMG-1266BC?style=for-the-badge&amp;logo=apple&amp;logoColor=white&amp;labelColor=101722" alt="macOS용 다운로드 · v1.0.0 DMG"></a>
+  <a href="https://github.com/occcat/hi-skydive/releases/download/v1.1.0/Hi-Skydive-1.1.0-universal.dmg"><img src="https://img.shields.io/badge/macOS%EC%9A%A9%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-v1.1.0%20DMG-1266BC?style=for-the-badge&amp;logo=apple&amp;logoColor=white&amp;labelColor=101722" alt="macOS용 다운로드 · v1.1.0 DMG"></a>
 </p>
 
 <p><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.ru.md">Русский</a></p>
@@ -29,13 +29,13 @@ Hi Skydive는 [Mac용 ChatGPT의 Skydive](https://openai.com/index/meet-skydive/
 
 **Hi Skydive는 macOS만 지원합니다. Windows는 지원하지 않습니다.**
 
-**[DMG 다운로드](https://github.com/occcat/hi-skydive/releases/download/v1.0.0/Hi-Skydive-1.0.0-universal.dmg)** · [v1.0.0](https://github.com/occcat/hi-skydive/releases/tag/v1.0.0) · Apple Silicon + Intel
+**[DMG 다운로드](https://github.com/occcat/hi-skydive/releases/download/v1.1.0/Hi-Skydive-1.1.0-universal.dmg)** · [v1.1.0](https://github.com/occcat/hi-skydive/releases/tag/v1.1.0) · Apple Silicon + Intel
 
 디스크 이미지를 열고 **Hi Skydive** 를 응용 프로그램 폴더로 드래그한 다음 그곳에서 실행하세요. Universal 2 설치 파일은 Developer ID로 서명되었으며 Apple 공증을 받았습니다. Xcode나 개발자 계정은 필요하지 않습니다.
 
 macOS 26 이상, 설치된 **en_US** 받아쓰기 모델, [Mac용 ChatGPT의 Skydive](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac)가 필요합니다. Skydive를 한 번 열고 백그라운드에서 실행해 두세요.
 
-[릴리스 노트 및 체크섬](https://github.com/occcat/hi-skydive/releases/tag/v1.0.0)
+[릴리스 노트 및 체크섬](https://github.com/occcat/hi-skydive/releases/tag/v1.1.0)
 
 ### 소스에서 빌드
 
@@ -54,10 +54,10 @@ open "Hi Skydive.app"
 
 ## 빠른 시작
 
-소스에서 빌드한 경우 메뉴 막대에서 **使用引导…** 를 열고 **麦克风** (마이크)과 **辅助功能** (손쉬운 사용)을 차례로 허용하세요. **试试口令** 으로 Mac에서 연습하거나 **开始使用** 을 눌러 설정을 마칠 수 있습니다. 권한은 **权限设置** 에서 다시 확인할 수 있습니다. 다운로드한 v1.0.0은 아래 1~2단계에 따라 설정하세요.
+처음 실행하면 설정 안내가 열립니다. 앱은 중국어 간체로 표시됩니다. 다시 열려면 메뉴 막대의 마이크를 클릭하고 **使用引导…** 를 선택하세요.
 
-1. 메뉴 막대의 마이크를 클릭합니다. 현재 앱은 중국어 간체로 표시됩니다. **允许辅助功能…** 을 선택한 뒤 시스템 설정의 개인정보 보호 및 보안에서 Hi Skydive에 손쉬운 사용 권한을 허용합니다.
-2. 같은 메뉴에서 **允许麦克风…** 을 선택하고 마이크 권한을 허용합니다.
+1. Hi Skydive에 **麦克风** (마이크)과 **辅助功能** (손쉬운 사용) 권한을 허용하세요. 나중에 **权限设置** 에서 확인할 수 있습니다.
+2. **试试口令** 을 선택하면 대화를 시작하지 않고 Mac에서 호출어를 연습할 수 있습니다. 연습은 건너뛸 수 있습니다. **开始使用** 을 눌러 설정을 마치세요.
 3. 마이크 아이콘이 채워지면 **Hi Skydive** 만 말합니다. **Talk or type** 이 표시되면 요청을 말하세요. 전환 중의 음성은 전달되지 않습니다.
 4. **暂停监听** 으로 일시 정지하고 **恢复监听** 으로 재개합니다. **退出 Hi Skydive** 로 앱을 종료해도 기존 Skydive 대화는 계속됩니다.
 

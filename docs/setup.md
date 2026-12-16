@@ -27,7 +27,7 @@ Use `security find-identity -v -p codesigning` locally to identify your certific
 ./Scripts/verify.zsh --app-only
 ```
 
-## First launch from source
+## First launch
 
 The first manual launch opens **使用引导…**. The guide highlights the next missing permission, starting with Microphone and then Accessibility. Open **权限设置** in the menu bar to revisit either setting. If the US English model is missing, the guide links to Keyboard settings. All grants require your input.
 

@@ -5,7 +5,7 @@
 **Say “Hi Skydive” to start a Skydive voice session on your Mac. No Siri required.**
 
 <p>
-  <a href="https://github.com/occcat/hi-skydive/releases/download/v1.0.0/Hi-Skydive-1.0.0-universal.dmg"><img src="https://img.shields.io/badge/Download%20for%20macOS-v1.0.0%20DMG-1266BC?style=for-the-badge&amp;logo=apple&amp;logoColor=white&amp;labelColor=101722" alt="Download for macOS · v1.0.0 DMG"></a>
+  <a href="https://github.com/occcat/hi-skydive/releases/download/v1.1.0/Hi-Skydive-1.1.0-universal.dmg"><img src="https://img.shields.io/badge/Download%20for%20macOS-v1.1.0%20DMG-1266BC?style=for-the-badge&amp;logo=apple&amp;logoColor=white&amp;labelColor=101722" alt="Download for macOS · v1.1.0 DMG"></a>
 </p>
 
 <p><b>English</b> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.ru.md">Русский</a></p>
@@ -34,13 +34,13 @@ Hi Skydive is a small, independent menu bar app for [Skydive in ChatGPT for Mac]
 
 **Hi Skydive supports macOS only. Windows is unsupported.**
 
-**[Download the DMG](https://github.com/occcat/hi-skydive/releases/download/v1.0.0/Hi-Skydive-1.0.0-universal.dmg)** · [v1.0.0](https://github.com/occcat/hi-skydive/releases/tag/v1.0.0) · Apple Silicon + Intel
+**[Download the DMG](https://github.com/occcat/hi-skydive/releases/download/v1.1.0/Hi-Skydive-1.1.0-universal.dmg)** · [v1.1.0](https://github.com/occcat/hi-skydive/releases/tag/v1.1.0) · Apple Silicon + Intel
 
 Open the disk image, drag **Hi Skydive** to **Applications**, then launch it from Applications. The Universal 2 installer is signed with Developer ID and notarized by Apple. No Xcode or developer account is required.
 
 Requires macOS 26 or later, the installed **en_US** dictation model and [Skydive in ChatGPT for Mac](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac). Open Skydive once and keep it running in the background.
 
-[Release notes and checksum](https://github.com/occcat/hi-skydive/releases/tag/v1.0.0)
+[Release notes and checksum](https://github.com/occcat/hi-skydive/releases/tag/v1.1.0)
 
 <img src="docs/assets/installer.png" alt="Drag Hi Skydive to Applications in the disk image" width="540">
 
@@ -61,10 +61,10 @@ This creates a locally signed app in your checkout. The build uses Swift Package
 
 ## Quick start
 
-If you built from source, open **使用引导…** from the menu bar. Allow **麦克风** (Microphone) and **辅助功能** (Accessibility), then choose **试试口令** to practice locally or **开始使用** to finish. **权限设置** reopens each permission. For the v1.0.0 download, follow steps 1 and 2 below.
+The setup guide opens on first launch. The app uses Simplified Chinese. To reopen the guide, click the microphone in the menu bar and choose **使用引导…**.
 
-1. Click the microphone in the menu bar. The helper currently uses Simplified Chinese labels. Choose **允许辅助功能…** and enable **Hi Skydive** in **System Settings → Privacy & Security → Accessibility**.
-2. Open the same menu, choose **允许麦克风…** and grant microphone access. These permissions are separate from Skydive's own permissions.
+1. Allow **麦克风** (Microphone) and **辅助功能** (Accessibility) for Hi Skydive. You can review both later under **权限设置**.
+2. Choose **试试口令** to practice locally without starting a conversation, or skip practice. Click **开始使用** to finish setup.
 3. A filled microphone means the helper is listening. Say **Hi Skydive**, pause and wait for **Talk or type**. Now speak your request.
 4. Use **暂停监听** to pause and **恢复监听** to resume. **退出 Hi Skydive** quits the helper. An active Skydive voice session continues until you end it in Skydive.
 
