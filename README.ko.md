@@ -75,3 +75,7 @@ open "Hi Skydive.app"
 대기 중에는 기기에서 오디오를 분석합니다. 다른 사람의 목소리나 재생 중인 오디오에도 반응할 수 있으며 화자를 인증하지 않습니다. 이후 대화에는 Skydive의 권한과 서비스 약관이 적용됩니다. 영어 UI 레이블이 바뀌면 작동하지 않을 수 있습니다. 약 10초 뒤에도 음성 입력이 시작되지 않으면 **Speak to Skydive** 버튼을 확인하세요.
 
 [설정 및 로그인 시 실행](docs/setup.md) · [개발 가이드](docs/development.md) · [테스트](docs/testing.md)
+
+## 기여 안내
+
+외부 풀 리퀘스트는 받지 않습니다. 아이디어가 있다면 [이 저장소를 포크](https://github.com/occcat/hi-skydive/fork)하여 직접 구현해 보세요.

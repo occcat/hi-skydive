@@ -75,3 +75,7 @@ O primeiro comando verifica permissões, modelo e estado do Skydive. O segundo t
 Enquanto aguarda a frase, o app processa áudio no Mac. Outras vozes e gravações podem ativá-lo. Não há autenticação de voz. A conversa seguinte usa as permissões e os serviços do Skydive. A integração depende dos controles em inglês. Se a voz não começar em cerca de dez segundos, procure **Speak to Skydive**.
 
 [Configuração e início automático](docs/setup.md) · [Desenvolvimento](docs/development.md) · [Testes](docs/testing.md)
+
+## Contribuições
+
+Não aceitamos pull requests externos. Se tiver uma ideia, você pode [criar um fork deste repositório](https://github.com/occcat/hi-skydive/fork) e desenvolvê-la na sua própria versão.

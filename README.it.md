@@ -75,3 +75,7 @@ Il primo comando controlla autorizzazioni, modello e stato. Il secondo si chiude
 Durante l’ascolto il Mac elabora l’audio in locale. Altre voci e registrazioni possono attivare l’app, che non verifica l’identità di chi parla. La conversazione successiva dipende dai servizi e dalle autorizzazioni di Skydive. L’integrazione usa i controlli in inglese. Se la voce non si attiva entro circa dieci secondi, cerca **Speak to Skydive**.
 
 [Configurazione e avvio automatico](docs/setup.md) · [Sviluppo](docs/development.md) · [Test](docs/testing.md)
+
+## Contributi
+
+Non accettiamo pull request esterne. Se hai un’idea, puoi [creare un fork di questo repository](https://github.com/occcat/hi-skydive/fork) e svilupparla nella tua versione.

@@ -96,4 +96,8 @@ While listening, the helper processes microphone audio locally to find the greet
 - [Packaging and notarizing a release](docs/releasing.md)
 - [Source layout and microphone handoff](docs/development.md)
 - [Test tiers and manual verification](docs/testing.md)
-- [Contributor instructions](AGENTS.md) · [Report an issue](https://github.com/occcat/hi-skydive/issues)
+- [Maintainer instructions](AGENTS.md) · [Report an issue](https://github.com/occcat/hi-skydive/issues)
+
+## Contributions
+
+We don’t accept external pull requests. If you have an idea, feel free to [fork this repository](https://github.com/occcat/hi-skydive/fork) and develop it in your own version.
